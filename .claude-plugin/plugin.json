@@ -1,0 +1,5 @@
+{
+  "name": "usability-panel",
+  "description": "Run a simulated usability panel on a pull request, branch, or product spec.",
+  "author": {"name": "Charlie Graham"}
+}
