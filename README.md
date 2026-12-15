@@ -6,6 +6,8 @@ Run a simulated usability review on a pull request, branch, or product spec. Get
 
 ## Install
 
+[Download usability-panel.skill](https://github.com/grahac/usability-panel/releases/download/v1.0.0/usability-panel.skill) to upload it as a custom skill.
+
 ```text
 /plugin marketplace add grahac/claude_skills
 /plugin install usability-panel@grahac-claude-plugins
